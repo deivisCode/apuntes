@@ -27,7 +27,6 @@
 ]
 
 // :FACER: Grafos e tal..?
-
 #definicion(
     nome : "Dominio dunha función",
     ancora : "def:conxuntos:dominio"
@@ -173,17 +172,17 @@ $Y$, e temos o contexto adicional de $A$ e $B$.
     función $f$ é #indice("Función")[Inxectiva] inxectiva. É dicir,
 
     $
-        f "inxectiva" \
-        :sse \
-        a_1 eq.not a_2 implica f(a_1) eq.not f(a_2).
+        f "inxectiva"
+        :sse
+        lr((a_1 eq.not a_2 implica f(a_1) eq.not f(a_2)), size: #130%).
     $
 
     Ou, equivalentemente,
 
     $
-        f "inxectiva" \
-        :sse \
-        f(a_1) = f(a_2) implica a_1 = a_2.
+        f "inxectiva"
+        :sse
+        lr((f(a_1) = f(a_2) implica a_1 = a_2), size: #130%).
     $
 
 ]

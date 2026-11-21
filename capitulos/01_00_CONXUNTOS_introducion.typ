@@ -32,9 +32,11 @@ verdade neste capítulo tamén o será en todos os seguintes, _sen excepción_.
 
 Este capítulo pretende ser algo máis formal do esperado nunhas notas de métodos
 matemáticos para a física, pero non ata o punto de ser unha norma exacta de
-como tratar con conxuntos. Comézase presentando as nocións básicas de conxuntos
-en forma de definicións: conxuntos, subconxuntos, conxuntos iguais, intersección,
-diferenza, unión, etc. Continúase explicando o concepto de relación e varios
-casos concretos, e continúase con funcións cas propiedades e definicións usuais
-de imaxe, rango, inxectividade, sobrexectividade, etc. Ao final, unha pequena
-sección sobre diagramas para saber como lelos e por que son relevantes.
+como tratar con conxuntos. Comézase presentando uns trazos de lóxica
+proposicional, necesaria para poder facer demostracións matemáticas.
+Continuamos con nocións básicas conxuntos en forma de definicións: conxuntos,
+subconxuntos, conxuntos iguais, intersección, diferenza, unión, etc. Continúase
+explicando o concepto de relación e varios casos concretos, e continúase con
+funcións cas propiedades e definicións usuais de imaxe, rango, inxectividade,
+sobrexectividade, etc. Ao final, unha pequena sección sobre diagramas para
+saber como lelos e por que son relevantes.

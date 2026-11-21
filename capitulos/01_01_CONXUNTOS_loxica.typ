@@ -6,7 +6,8 @@
     ancora : "sec:conxuntos:loxica"
 )
 
-Antes de nada é preciso mencionar rápidamente varios conceptos de lóxica
+// :FACER: Cuantificadores
+Antes de nada é preciso mencionar rapidamente varios conceptos de lóxica
 matemática. Non me interesa afondar no tema máis aló das definicións e exemplos
 dos conceptos máis importantes, que se usarán logo para as demostracións nas
 seguintes seccións e capítulos.
@@ -22,19 +23,19 @@ finito ten unha base", "2 != 3". Todas estas son _proposicións_, é dicir,
 enunciados que se resolven cun valor de verdade, certo ou falso.
 
 En matemáticas queremos simplificar as proposicións cunha linguaxe clara,
-usando os chamados operadores lóxicos. Comezamos definindoos: @ariel_2000
+usando os chamados operadores lóxicos. Comezamos definíndoos: @ariel_2000
 - Disxunción: denotada por $or$. Se $P,Q$ son proposicións, a disxunción é
-  outra propsición, $P or Q$ que é certa se, e so se, calquera de $P$ ou $Q$ o
+  outra proposición, $P or Q$ que é certa se, e so se, calquera de $P$ ou $Q$ o
   son.
 - Conxunción: denotada por $and$. Se $P,Q$ son proposicións, a disxunción é
-  outra propsición, $P and Q$ que é certa se, e so se, ambas $P$ e $Q$ o son. 
+  outra proposición, $P and Q$ que é certa se, e so se, ambas $P$ e $Q$ o son. 
 - Implicación: denotada por $implica$. Se $P,Q$ son dúas proposicións, a
   implicación $P implica Q$ é falsa se, e so se, o antecedente ($P$) é
   verdadeiro e o consecuente ($Q$) é falso.
 - Doble implicación: denotada por $arrow.double.l.r$. Se $P,Q$ son dúas
   proposicións, a dobre implicación $P arrow.double.l.r$ é verdadeira se, e so
   se, ambas $P$ e $Q$ son simultaneamente verdadeiras ou falsas.
-- Negacion: denotada por $not$. Se $P$ é unha proposición calquera, $not P$ é a
+- Negación: denotada por $not$. Se $P$ é unha proposición calquera, $not P$ é a
   proposición co valor de verdade oposto.
 
 Con estas operacións podemos construír proposicións compostas a partir doutras
@@ -87,7 +88,7 @@ $
 }
 
 Dicimos que unha proposición composta é unha _tautoloxía_ se é certa
-independentemente do valor de verdade das propsicións simples que a compoñen.
+independentemente do valor de verdade das proposicións simples que a compoñen.
 
 Temos varios casos importantes de proposicións compostas:
 - $P sse Q$ é o mesmo que dicir que, simultaneamente, $P implica Q$ e $Q
@@ -97,7 +98,7 @@ Temos varios casos importantes de proposicións compostas:
     ((P implica R) and (Q implica R)) implica ((P or Q) implica R),
   $
   podemos tomar tipicamente $P = P, Q = not P$. Exemplo típico, a
-  irracionalidade da torre de exponentes, $sqrt(2)^sqrt(2)^sqrt(2)$.
+  irracionalidade da torre de expoñentes, $sqrt(2)^sqrt(2)^sqrt(2)$.
 - Engadindo engades:
   $
     ((P implica Q) and P) implica Q.
@@ -106,7 +107,7 @@ Temos varios casos importantes de proposicións compostas:
   $
     ((P implica Q) and not Q) implica not P.
   $
-- Reducción ao absurdo. Probar $P$ demostrando que
+- Redución ao absurdo. Probar $P$ demostrando que
   $
     not P implica Q and not Q,
   $

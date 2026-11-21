@@ -2,7 +2,7 @@
 #import("/funcions/simbolos.typ"): *
 
 #seccion(
-    nome : "Conceptos básicos",
+    nome : "Conceptos básicos de Conxuntos",
     ancora : "sec:conxuntos:conceptos"
 )
 
@@ -15,7 +15,6 @@ non o vexo necesario.
     nome : "Conxunto",
     ancora : "def:conxuntos:conxunto"
 )[
-    // :FACER: axiomas
     Un #indice[Conxunto] conxunto é unha colección arbitraria de obxectos, que
     chamaremos _elementos_ que cumpren unha serie de axiomas (que agora mesmo
     non necesitamos mencionar). Ademais, #nota[Seguramente debería explicar
@@ -33,7 +32,7 @@ non o vexo necesario.
     a $A$ escribimos $a in A$, e $a in.not A$ no caso contrario.
 
     Os conxuntos poden definirse _por extensión_, nomeando todos os elementos
-    que contén dentro parénteses recurvos (ou chaves),
+    que contén dentro parénteses recurvados (ou chaves),
 
     $
         A = {a_1, a_2, a_3, ...};
@@ -58,7 +57,7 @@ non o vexo necesario.
     onde a pesar de ter infinitos elementos podemos usar unha elipsis (os
     puntos $dots$) se se sobreentende o que se quere dicir. Un exemplo de
     conxunto por compresión son os números racionais $QQ = { a/b | a,b in ZZ}$.
-    En calquera caso, usamos parénteses recurvos pra indicar que estamos a
+    En calquera caso, usamos parénteses recurvados pra indicar que estamos a
     construír un conxunto.
 ]
 
@@ -81,7 +80,6 @@ in RR | 0x = 7}$.
     Dicimos que os conxuntos $A,B$ son iguais, $A=B$, se conteñen exactamente
     os mesmos elementos. É dicir,
 
-    // :FACER: explicar implicas, sse, etc.
     $
         A = B :sse ( x in A sse x in B ).
     $
@@ -137,7 +135,7 @@ $
     space.quad x in A sse x in B
 $
 
-ou, análogamente,
+ou, analogamente,
 
 $
     A subset.eq B "máis" B subset.eq A.
@@ -160,8 +158,13 @@ de probar. Ou pode que teñamos que usar a primeira relación.
     $
 ]
 
+#notacion[
+    O conxunto potencia, $scr(P)(A)$, tamén se pode chamar _conxunto de partes
+    de $A$_
+]
+
 O conxunto potencia non é máis que todos os subconxuntos posibles. Este
-constructo aparece a miúdo en topoloxía onde se van construir conxuntos
+constructo aparece a miúdo en topoloxía onde se van construír conxuntos
 concretos a partires del e tamén como exemplo de topoloxías concretas, por
 exemplo a topoloxía _discreta_.
 
@@ -182,14 +185,15 @@ exemplo a topoloxía _discreta_.
     Ás veces ao conxunto complementario tamén se lle denota por $B^c$.
 ]
 
-// :FACER: distributibas Union e Inter
+// :FACER: distributivas Union e Inter
+// :FACER: Union, interseccion arbitrarias
 #definicion(
     nome : "Unión de conxuntos",
     ancora : "def:conxuntos:union",
 )[
     Sexan $A$ e $B$ dous conxuntos calquera. O #indice("Conxunto")[Unión]
     conxunto unión de $A$ e $B$, denotado por $A union B$, é o conxunto formado
-    por todos os elemetos de $A$ e de $B$. É dicir,
+    por todos os elementos de $A$ e de $B$. É dicir,
 
     $
         A union B := { x | x in A "ou" x in B}.
@@ -224,10 +228,22 @@ exemplo a topoloxía _discreta_.
     $
 ]
 
-Ás veces, o conxunto diferenza tamén se indica como $A\\B$, inda que me parece
-algo confuso logo cando aparecen os conceptos de _cocientes_ doutros obxectos
-matemáticos que tamén se denotan deste modo.
+#notacion[
+    Ás veces, o conxunto diferenza tamén se indica como $A\\B$, inda que me
+    parece algo confuso logo cando aparecen os conceptos de _cocientes_ doutros
+    obxectos matemáticos que tamén se denotan deste modo.
+]
 
-// :FACER: Union, interseccion arbitrarias
-// :FACER: Cartesiano
-// :FACER: Cuantificadores
+#definicion(
+    nome: "Produto cartesiano",
+    ancora: "def:conxuntos:produto-cartesiano",
+)[
+    Sexan $A, B$ dous conxuntos calquera. Definimos o produto cartesiano,
+    denotado $A times B$, de ditos conxuntos como o conxunto de parellas
+    ordenadas
+
+    $
+        A times B := {(a, b) | a in A, b in B}.
+    $
+
+]

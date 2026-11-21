@@ -11,9 +11,6 @@ Existen moitos tipos de relacións, como as de _orde_ que dan lugar ao estudo de
 retículas, pero nós centraremos o noso interese (polo de agora) nas de
 equivalencia.
 
-// Unha noción de gran interese na teoría de conxuntos e, por extensión, en todas
-// as matemáticas é a de relación de equivalencia.
-
 Antes de nada, unha definición preliminar.
 
 #definicion(
