@@ -85,9 +85,9 @@
                 align: left,
                 rows: (5em, 5em),
                 [
-                    RAMA #simbolos[] #sys.inputs.at("rama") \
-                    HASH #simbolos[] #sys.inputs.at("hash") \
-                    DIRT #sys.inputs.at("dirt")
+                    RAMA #simbolos[] #sys.inputs.at("rama", default: "sen git") \
+                    HASH #simbolos[] #sys.inputs.at("hash", default: "sen git") \
+                    DIRT #sys.inputs.at("dirt", default: "sen git")
                 ],
                 [
                     #let inicio = datetime(year:2025, month:8, day:1)
@@ -95,7 +95,7 @@
                     INIC #inicio.display() \
                     ACTU #datetime.today().display() \
                     DURA #{ actual - inicio }.days() días \
-                    CONT #sys.inputs.at("contribucions") contribucións
+                    CONT #sys.inputs.at("contribucions", default: "sen git") contribucións
                 ]
             )
         }
