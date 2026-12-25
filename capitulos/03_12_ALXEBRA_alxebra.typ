@@ -26,7 +26,7 @@ Agora miraremos en maior detalle varios resultados máis elaborados.
 ]
 
 #imaxe(
-    nome : "/.pdf/03_ALXEBRA_FIG_01_teorema-isomorfismos.pdf",
+    nome : "/.xerados/pdf/03_ALXEBRA_FIG_01_teorema-isomorfismos.pdf",
     pe : [
         Cun diagrama, Polo teorema @teo:alxebra:isomorfismos-primeiro podemos
         dicir que existe a función $phi$ e que é un isomorfismo.

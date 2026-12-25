@@ -110,7 +110,7 @@ dicir, un produto hermítico é un caso concreto de produto interno.
 ]
 
 #imaxe(
-    nome : "/.pdf/05_ALXEBRA-MULTILINEAL_FIG_01_produtos-e-espazos.pdf",
+    nome : "/.xerados/pdf/05_ALXEBRA-MULTILINEAL_FIG_01_produtos-e-espazos.pdf",
     pe : [A composición dunha función ca súa inversa é a función identidade.]
 )
 

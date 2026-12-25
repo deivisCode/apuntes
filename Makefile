@@ -1,14 +1,14 @@
 SHELL := bash
-.DEFAULT_GOAL := .pdf/apuntes.pdf
+.DEFAULT_GOAL := .xerados/pdf/apuntes.pdf
 .PHONY: limpa descargar_fontes comprobar_fontes
 
 METODO := compile
-XERADOS := .pdf/* .aux/*
+XERADOS := .xerados/*
 
 # Os nomes das figuras en PDF
 # $(patsubst pattern,replacement,text)
 # https://www.gnu.org/software/make/manual/html_node/Text-Functions.html
-FIGURAS_PDF = $(patsubst figuras/typ/%.typ, .pdf/%.pdf, $(wildcard figuras/typ/*.typ))
+FIGURAS_PDF = $(patsubst figuras/typ/%.typ, .xerados/pdf/%.pdf, $(wildcard figuras/typ/*.typ))
 
 # Opcions para compilar
 OPCIONS := \
@@ -19,9 +19,9 @@ OPCIONS := \
 	--ignore-system-fonts     \
 	--ignore-embedded-fonts   \
 	--font-path=fontes        \
-	--deps=.aux/deps.json     \
 	--deps-format=json        \
-	--timings=.aux/perf_{n}.json
+	--deps=.xerados/aux/deps.json \
+	--timings=.xerados/aux/perf_{n}.json
 
 INFO_GIT := \
 	--input rama=$(shell git rev-parse --abbrev-ref HEAD) \
@@ -30,23 +30,25 @@ INFO_GIT := \
 	--input contribucions=$(shell git rev-list HEAD --count)
 
 # Hai que asegurarse de que existe o directorio .pdf e .aux
-$(shell mkdir -p .pdf)
-$(shell mkdir -p .aux)
+$(shell mkdir -p .xerados/pdf)
+$(shell mkdir -p .xerados/aux)
+$(shell mkdir -p .xerados/svg)
+$(shell mkdir -p .xerados/dot)
 
 # Xeramos os apuntes
 # Esto é pa que Make non borre os PDF se o quito con CTRL-C
-.PRECIOUS: .pdf/apuntes.pdf $(FIGURAS_PDF)
+.PRECIOUS: .xerados/pdf/apuntes.pdf $(FIGURAS_PDF)
 
-.pdf/apuntes.pdf: apuntes.typ funcions/* $(wildcard capitulos/*.typ) $(FIGURAS_PDF)
+.xerados/pdf/apuntes.pdf: apuntes.typ funcions/* $(wildcard capitulos/*.typ) $(FIGURAS_PDF)
 	typst $(METODO) \
 		$(OPCIONS) \
 		$(INFO_GIT) \
-		apuntes.typ .pdf/apuntes.pdf
+		apuntes.typ .xerados/pdf/apuntes.pdf
 
 # Xerar as figuras
 # https://www.gnu.org/software/make/manual/html_node/Static-Usage.html#index-_0025_002c-quoting-in-static-pattern
 # 4.12.1 Syntax of Static Pattern Rules
-$(FIGURAS_PDF): .pdf/%.pdf: figuras/typ/%.typ
+$(FIGURAS_PDF): .xerados/pdf/%.pdf: figuras/typ/%.typ
 	typst compile \
 		$(OPCIONS) \
 		$^ $@

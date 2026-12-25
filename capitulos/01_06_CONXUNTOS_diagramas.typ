@@ -10,7 +10,7 @@ Un recurso gráfico moi útil son os diagramas, que consisten nunha serie de
 _vértices_ e de _frechas_ (ou _arestas_ con dirección). Por exemplo
 
 #imaxe(
-    nome : "/.pdf/01_CONXUNTOS_FIG_00_diagrama-conmutativo.pdf",
+    nome : "/.xerados/pdf/01_CONXUNTOS_FIG_00_diagrama-conmutativo.pdf",
     pe: [Exemplo de diagrama conmutativo],
 )
 
@@ -22,7 +22,7 @@ esto significa que a composición de traxectorias vermellas é igual á traxecto
 azul:
 
 #imaxe(
-    nome : "/.pdf/01_CONXUNTOS_FIG_01_diagrama-conmutativo-cor.pdf",
+    nome : "/.xerados/pdf/01_CONXUNTOS_FIG_01_diagrama-conmutativo-cor.pdf",
     pe : [Diagrama anterior separado por cor]
 )
 
@@ -38,6 +38,6 @@ Unha imaxe vale máis que mil palabras. E un bo diagrama tamén.
 Por exemplo, a composición ca función inversa @def:conxuntos:inversa
 
 #imaxe(
-    nome : "/.pdf/01_CONXUNTOS_FIG_02_composicion.pdf",
+    nome : "/.xerados/pdf/01_CONXUNTOS_FIG_02_composicion.pdf",
     pe : [A composición dunha función ca súa inversa é a función identidade.]
 )
