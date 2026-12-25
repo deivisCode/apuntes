@@ -27,6 +27,22 @@
     cite(label(nome))
 }
 
+/// Garda información en forma de dicionario nun metadato de typst, para logo
+/// consultalo externamente con `typst eval 'query(metadata)'`
+#let grafo(
+    concepto: none,
+    relacionado: none
+) = {
+    assert(concepto != none, message: "O concepto para o grafo non pode ser 'none'")
+    assert(relacionado != none, message: "Conceptos relacionados para o grafo non poden ser 'none'")
+    metadata(
+        (
+            concepto    : concepto,
+            relacionado : (relacionado,).flatten(), // isto é para poder usar o argumento como
+        )                                          // relacionado: ("a")  -> devolve "a"
+    )                                              // relacionado: ("a",) -> devolve [a]
+}
+
 /// Un teorema simple, e.g. '#teorema("fermat", "teo:fermat")[$a+b=0$]
 #let teorema(
     nome   : " -- SEN NOME -- ",

@@ -53,5 +53,13 @@ $(FIGURAS_PDF): .xerados/pdf/%.pdf: figuras/typ/%.typ
 		$(OPCIONS) \
 		$^ $@
 
+# Xera un grafo con esquema de posicións SFDP de varios conceptos dos apuntes
+grafo: .xerados/svg/grafo.svg
+.xerados/svg/grafo.svg: .xerados/dot/grafo.dot
+	dot -Tsvg -o.xerados/svg/grafo.svg .xerados/dot/grafo.dot
+.xerados/dot/grafo.dot: trebellos/typst_a_dot.jq .xerados/pdf/apuntes.pdf # porque fai falla compilalo todo pa ter as figuras tamén...
+	typst eval 'query(metadata)' --in apuntes.typ \
+	| jq -r -f trebellos/typst_a_dot.jq > .xerados/dot/grafo.dot
+
 limpa:
 	rm -rf $(XERADOS)
